@@ -2,7 +2,7 @@ import { Result } from './result.ts'
 
 /**
  * Inject styles in the DOM
- * @param string the string to inject, can be a url or a css string
+ * @param string - the string to inject, can be a url or a css string
  * @example injectStyles('https://example.com/styles.css')
  * @example injectStyles('body { background-color: red; }')
  * @returns a Result object

@@ -13,7 +13,7 @@ export const markableRegex = /\.(?:c|m)?js$|\.css$|\.html$/u
 
 /**
  * Load package.json file data
- * @param location the location of the package.json file
+ * @param location - the location of the package.json file
  * @returns the package.json version
  */
 export function getPackageJsonVersion(location = path.join(process.cwd(), 'package.json')) {
@@ -36,7 +36,7 @@ export const noGitCommit = 'no-git-commit'
 
 /**
  * Get the short hash of the last git commit
- * @param cwd the directory to run git in
+ * @param cwd - the directory to run git in
  * @returns the short commit hash, or "no-git-commit" when git or the repository is not available
  */
 export function getGitCommit(cwd = process.cwd()) {
@@ -51,10 +51,10 @@ export function getGitCommit(cwd = process.cwd()) {
 
 /**
  * Generate the mark to inject
- * @param options the options
- * @param options.commit the commit hash to use, if empty, will use the last git commit hash
- * @param options.date the date to use, if empty, will use the current date
- * @param options.version the version to use, like the one from package.json
+ * @param options - the options
+ * @param options.commit - the commit hash to use, if empty, will use the last git commit hash
+ * @param options.date - the date to use, if empty, will use the current date
+ * @param options.version - the version to use, like the one from package.json
  * @returns the mark to inject, like "4.2.0 - 123abc45 - 01/01/2021 12:00:00"
  */
 export function generateMark({ commit = '', date = formatDate(new Date(), 'dd/MM/yyyy HH:mm:ss'), version = '' }: Readonly<{ commit?: string; date?: string; version?: string }>) {

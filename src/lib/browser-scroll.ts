@@ -3,7 +3,7 @@ import { invariant } from './invariant.ts'
 
 /**
  * Smoothly scroll the page to the first element matching the given selector
- * @param querySelector the selector of the element to scroll to
+ * @param querySelector - the selector of the element to scroll to
  * @throws {Error} if no element matches the selector
  */
 export function scrollToElement(querySelector: string) {

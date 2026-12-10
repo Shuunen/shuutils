@@ -10,8 +10,8 @@ function get<Type = unknown>(key: string): Type | undefined
 
 /**
  * Get a value from the storage media
- * @param key The key of the value to get
- * @param defaultValue The default value to return if the key is not found
+ * @param key - The key of the value to get
+ * @param defaultValue - The default value to return if the key is not found
  * @returns The value or defaultValue if not found
  */
 function get<Type = unknown>(key: string, defaultValue?: Type) {
@@ -31,8 +31,8 @@ function get<Type = unknown>(key: string, defaultValue?: Type) {
 
 /**
  * Set a value in the storage
- * @param key The key of the value to set
- * @param data The value to set
+ * @param key - The key of the value to set
+ * @param data - The value to set
  * @returns The given value
  */
 function set<Type>(key: string, data: Type) {
@@ -44,7 +44,7 @@ function set<Type>(key: string, data: Type) {
 
 /**
  * Check if storage has a value
- * @param key The key of the value to check
+ * @param key - The key of the value to check
  * @returns true if storage has a value for the given key
  */
 function has(key: string) {
@@ -53,7 +53,7 @@ function has(key: string) {
 
 /**
  * Remove a value from the storage
- * @param key The key of the value to remove
+ * @param key - The key of the value to remove
  */
 function clear(key: string) {
   const path = storage.prefix + key

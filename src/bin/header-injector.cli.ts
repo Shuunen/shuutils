@@ -34,7 +34,7 @@ const ignoredFolders = ['node_modules/', 'dist/', 'coverage/']
 
 /**
  * Tell if a file should get a header, skipping generated files and vendor folders
- * @param file the file path to check
+ * @param file - the file path to check
  * @returns true when the file should be processed
  */
 function isWantedFile(file: string) {
@@ -45,7 +45,7 @@ function isWantedFile(file: string) {
 
 /**
  * Parse command-line arguments into a key-value object
- * @param argv the command-line arguments
+ * @param argv - the command-line arguments
  * @returns parsed arguments as key-value pairs
  */
 function parseArgs(argv: string[]): Record<string, string> {
@@ -60,10 +60,10 @@ function parseArgs(argv: string[]): Record<string, string> {
 
 /**
  * Remove header from a file only if it matches the expected header
- * @param file the file path to process
- * @param header the exact header line to remove
- * @param content the file content
- * @param stats the metrics object to update
+ * @param file - the file path to process
+ * @param header - the exact header line to remove
+ * @param content - the file content
+ * @param stats - the metrics object to update
  * @returns void
  */
 // oxlint-disable-next-line max-params
@@ -84,10 +84,10 @@ function removeHeader(file: string, header: string, content: string, stats: Metr
 
 /**
  * Add or move header in a file
- * @param file the file path to process
- * @param header the header string to inject
- * @param content the file content
- * @param stats the metrics object to update
+ * @param file - the file path to process
+ * @param header - the header string to inject
+ * @param content - the file content
+ * @param stats - the metrics object to update
  * @returns void
  */
 // oxlint-disable-next-line max-params
@@ -119,7 +119,7 @@ type ProcessFileOptions = { file: string; header: string; isRemoveMode: boolean;
 
 /**
  * Process a single file to check and inject header if missing
- * @param options the options for processing the file
+ * @param options - the options for processing the file
  * @returns void
  */
 function processFile(options: ProcessFileOptions) {
@@ -136,7 +136,7 @@ function processFile(options: ProcessFileOptions) {
 
 /**
  * Generate a report string from the metrics
- * @param data the metrics object
+ * @param data - the metrics object
  * @returns formatted report string
  */
 export function report(data: Metrics): string {
@@ -153,7 +153,7 @@ export function report(data: Metrics): string {
 
 /**
  * Entry point for the header-injector CLI
- * @param argv the command-line arguments to parse (for testing purposes)
+ * @param argv - the command-line arguments to parse (for testing purposes)
  * @returns metrics or error
  */
 export async function main(argv: string[]) {

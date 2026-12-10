@@ -16,7 +16,7 @@ const utf8Decoder = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true })
 
 /**
  * Get the files to inject the mark in
- * @param target the glob to get files from, like "public/index.html" or "public/*.js", or a folder like "public" to target every js, css and html file inside it
+ * @param target - the glob to get files from, like "public/index.html" or "public/*.js", or a folder like "public" to target every js, css and html file inside it
  * @returns the files to inject the mark in
  */
 export async function getTargetFiles(target = process.argv[nbThird] ?? '') {
@@ -32,11 +32,11 @@ export async function getTargetFiles(target = process.argv[nbThird] ?? '') {
 
 /**
  * Inject the mark in the given files
- * @param options the options
- * @param options.files the files to inject the mark in
- * @param options.isReadOnly if true, will not write the files on disk (useful for unit tests)
- * @param options.mark the mark to inject
- * @param options.placeholder the placeholder to use to inject the mark
+ * @param options - the options
+ * @param options.files - the files to inject the mark in
+ * @param options.isReadOnly - if true, will not write the files on disk (useful for unit tests)
+ * @param options.mark - the mark to inject
+ * @param options.placeholder - the placeholder to use to inject the mark
  * @returns the total amount of mark injections in the targeted files
  */
 export function injectMarkInFiles({ files = [], isReadOnly = false, mark = 'no-mark', placeholder = 'unique-mark' }: Readonly<{ files?: readonly string[]; isReadOnly?: boolean; mark?: string; placeholder?: string }>) {
@@ -73,8 +73,8 @@ export function injectMarkInFiles({ files = [], isReadOnly = false, mark = 'no-m
 
 /**
  * Main function
- * @param target the glob to get files from, like "public/index.html" or "public/*.js", or a folder like "public" to target every js, css and html file inside it
- * @param logger the logger to report with, quiet by default so the unit tests stay silent
+ * @param target - the glob to get files from, like "public/index.html" or "public/*.js", or a folder like "public" to target every js, css and html file inside it
+ * @param logger - the logger to report with, quiet by default so the unit tests stay silent
  * @returns a Result object
  */
 export async function init(target = process.argv[nbThird] ?? '', logger = new Logger({ minimumLevel: '7-error' })) {

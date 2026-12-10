@@ -29,8 +29,8 @@ const leadingRegex = /^﻿?(?:#!.*\r?\n|@charset "[^"]*";\n?)?/u
 
 /**
  * Prepend a banner comment to a file content, keeping a shebang or a css @charset first
- * @param content the file content
- * @param banner the banner line to add, including its line break
+ * @param content - the file content
+ * @param banner - the banner line to add, including its line break
  * @returns the content with the banner
  */
 export function addBanner(content: string, banner: string) {
@@ -43,7 +43,7 @@ const inlineMapRegex = /(?<prefix>\/[*/]# sourceMappingURL=data:application\/jso
 
 /**
  * Shift a source map by one generated line, the line the banner adds
- * @param json the source map as json
+ * @param json - the source map as json
  * @returns the shifted source map as json, or the same json when it is not a source map
  */
 export function shiftSourceMap(json: string) {
@@ -58,7 +58,7 @@ export function shiftSourceMap(json: string) {
 
 /**
  * Shift a source map inlined as a base64 data url in a file content
- * @param content the file content
+ * @param content - the file content
  * @returns the content with its inline source map shifted, if any
  */
 function shiftInlineSourceMap(content: string) {
@@ -74,11 +74,11 @@ function shiftInlineSourceMap(content: string) {
 
 /**
  * Shift the source maps of a bundle file by the first line the banner adds, an empty mappings line keeps the rest aligned
- * @param options the options
- * @param options.bundle the whole bundle, holding the .map assets
- * @param options.content the text content of the bundle file that got a banner
- * @param options.file the bundle file that got a banner
- * @param options.warn the bundler warn function, for a source map that cannot be shifted
+ * @param options - the options
+ * @param options.bundle - the whole bundle, holding the .map assets
+ * @param options.content - the text content of the bundle file that got a banner
+ * @param options.file - the bundle file that got a banner
+ * @param options.warn - the bundler warn function, for a source map that cannot be shifted
  */
 function shiftMapsBelowBanner({ bundle, content, file, warn }: Readonly<{ bundle: Record<string, OutputFile>; content: string; file: OutputFile; warn: (message: string) => void }>) {
   const shifted = shiftInlineSourceMap(content)
@@ -98,12 +98,12 @@ function shiftMapsBelowBanner({ bundle, content, file, warn }: Readonly<{ bundle
 
 /**
  * Inject the mark in a single bundle file
- * @param options the options
- * @param options.content the file content
- * @param options.fileName the file name, like "assets/index.js"
- * @param options.hasBanner true to add a banner comment on js and css files
- * @param options.mark the mark to inject
- * @param options.placeholder the placeholder to replace
+ * @param options - the options
+ * @param options.content - the file content
+ * @param options.fileName - the file name, like "assets/index.js"
+ * @param options.hasBanner - true to add a banner comment on js and css files
+ * @param options.mark - the mark to inject
+ * @param options.placeholder - the placeholder to replace
  * @returns the updated content, whether a banner was added and whether a placeholder was left untouched
  */
 export function markContent({ content, fileName, hasBanner, mark, placeholder }: Readonly<{ content: string; fileName: string; hasBanner: boolean; mark: string; placeholder: string }>) {
@@ -118,9 +118,9 @@ export function markContent({ content, fileName, hasBanner, mark, placeholder }:
 /**
  * Bundler plugin that injects a unique mark like "4.2.0 - 123abc45 - 01/01/2021 12:00:00" in the built js, css and html files.
  * Works with vite, rolldown, rollup and tsdown, the version comes from the package.json in the vite root or the current working directory.
- * @param options the options
- * @param options.banner add a "/* unique-mark : ... *\/" first line to every js and css file, default true
- * @param options.placeholder the placeholder to replace, default "unique-mark"
+ * @param options - the options
+ * @param options.banner - add a "/* unique-mark : ... *\/" first line to every js and css file, default true
+ * @param options.placeholder - the placeholder to replace, default "unique-mark"
  * @returns the plugin to add to the bundler config
  * @example import { uniqueMark } from 'shuutils/plugins'
  * export default defineConfig({ plugins: [uniqueMark()] })

@@ -1,7 +1,7 @@
 /**
  * Determine whether the given object has a property
- * @param object the object to test
- * @param property the property to test
+ * @param object - the object to test
+ * @param property - the property to test
  * @returns true if the object has the property
  */
 export function hasOwn(object: object, property: string) {

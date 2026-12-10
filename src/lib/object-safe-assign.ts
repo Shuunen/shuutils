@@ -2,8 +2,8 @@ import { isRecord } from './object-is-record.ts'
 
 /**
  * Like Object.assign but only non-null/undefined values can overwrite
- * @param target Destination object
- * @param sources Object(s) to sequentially merge
+ * @param target - Destination object
+ * @param sources - Object(s) to sequentially merge
  * @returns The resulting object merged
  */
 export function safeAssign(target: Record<string, unknown>, ...sources: Readonly<Record<string, unknown>>[]) {

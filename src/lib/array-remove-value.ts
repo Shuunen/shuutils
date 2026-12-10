@@ -2,8 +2,8 @@ import { clone } from './object-clone.ts'
 
 /**
  * Remove a value from an array
- * @param array the array to remove the value from
- * @param value the value to remove
+ * @param array - the array to remove the value from
+ * @param value - the value to remove
  * @returns a copy of the array without the value
  */
 export function removeValueFromArray<Type>(array: readonly Type[], value: Type) {

@@ -9,8 +9,8 @@ const markRegex = /\d+\.\d+\.\d+ - [\da-f]{7,} - \d{2}\/\d{2}\/\d{4} \d{2}:\d{2}
 
 /**
  * Run the plugin generateBundle hook on a fake bundle
- * @param bundle the fake bundle
- * @param plugin the plugin to run
+ * @param bundle - the fake bundle
+ * @param plugin - the plugin to run
  * @returns the warnings emitted by the plugin
  */
 function runPlugin(bundle: Parameters<ReturnType<typeof uniqueMark>['generateBundle']>[1], plugin = uniqueMark()) {

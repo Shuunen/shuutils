@@ -9,9 +9,9 @@ const libFile = '/repo/src/lib/colors.ts'
 
 /**
  * Run a named rule on a file content
- * @param name the rule name
- * @param content the file content
- * @param filePath the file path
+ * @param name - the rule name
+ * @param content - the file content
+ * @param filePath - the file path
  * @returns true if the rule passes
  */
 function checkRule(name: string, content: string, filePath: string) {

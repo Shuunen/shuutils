@@ -15,7 +15,7 @@ export type Rule = {
 
 /**
  * Check if the given file is a test file
- * @param filePath the path of the file
+ * @param filePath - the path of the file
  * @returns true if the file is a test file
  */
 export function isTestFile(filePath: string): boolean {
@@ -24,7 +24,7 @@ export function isTestFile(filePath: string): boolean {
 
 /**
  * Check if the given file is a src/lib module, tests excluded
- * @param filePath the path of the file
+ * @param filePath - the path of the file
  * @returns true if the file is a lib module
  */
 export function isLibFile(filePath: string): boolean {
@@ -33,7 +33,7 @@ export function isLibFile(filePath: string): boolean {
 
 /**
  * Check if the given module has a sibling test file
- * @param filePath the path of the module
+ * @param filePath - the path of the module
  * @returns true if a sibling .test.ts file exists
  */
 function hasSiblingTest(filePath: string): boolean {
@@ -42,7 +42,7 @@ function hasSiblingTest(filePath: string): boolean {
 
 /**
  * Check if the given content exports a function or a class, type only, constant only and coverage ignored modules do not
- * @param content the content of the file
+ * @param content - the content of the file
  * @returns true if the content exports a function or a class
  */
 function exportsBehaviour(content: string): boolean {
@@ -52,7 +52,7 @@ function exportsBehaviour(content: string): boolean {
 
 /**
  * Check if a line can be skipped when looking backwards for a JSDoc block
- * @param line the line to check
+ * @param line - the line to check
  * @returns true if the line is blank or a line comment
  */
 function isSkippableLine(line: string): boolean {
@@ -62,7 +62,7 @@ function isSkippableLine(line: string): boolean {
 
 /**
  * List the exported functions and classes that are not preceded by a JSDoc block
- * @param content the content of the file
+ * @param content - the content of the file
  * @returns the names of the undocumented exports
  */
 export function getExportsWithoutJsdoc(content: string): string[] {
@@ -81,7 +81,7 @@ export function getExportsWithoutJsdoc(content: string): string[] {
 
 /**
  * Check that the barrel file exports every sibling lib module
- * @param filePath the path of the file, ignored unless it is an index.ts
+ * @param filePath - the path of the file, ignored unless it is an index.ts
  * @returns true if the barrel is up to date
  */
 function isBarrelUpToDate(filePath: string): boolean {
@@ -97,7 +97,7 @@ function isBarrelUpToDate(filePath: string): boolean {
 
 /**
  * Remove block and line comments from a file content
- * @param content the content of the file
+ * @param content - the content of the file
  * @returns the content without comments
  */
 function stripComments(content: string): string {
@@ -106,8 +106,8 @@ function stripComments(content: string): string {
 
 /**
  * Check that a lib module does not call console directly
- * @param content the content of the file
- * @param filePath the path of the file
+ * @param content - the content of the file
+ * @param filePath - the path of the file
  * @returns true if no direct console call is found
  */
 export function hasNoConsoleCall(content: string, filePath: string): boolean {
@@ -117,8 +117,8 @@ export function hasNoConsoleCall(content: string, filePath: string): boolean {
 
 /**
  * Check that a lib module does not import from a parent directory
- * @param content the content of the file
- * @param filePath the path of the file
+ * @param content - the content of the file
+ * @param filePath - the path of the file
  * @returns true if no parent import is found
  */
 export function hasNoRelativeParentImport(content: string, filePath: string): boolean {

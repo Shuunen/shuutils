@@ -3,7 +3,7 @@ import { Result } from './result.ts'
 
 /**
  * Convert a hex color to rgb
- * @param hex the hex color like "#0f0" or "#00ff00"
+ * @param hex - the hex color like "#0f0" or "#00ff00"
  * @returns the rgb color
  */
 export function hexToRgb(hex: string) {
@@ -27,7 +27,7 @@ export function hexToRgb(hex: string) {
 // Credits to https://css-tricks.com/converting-color-spaces-in-javascript/
 /**
  * Transform a HEX color to HSL
- * @param hex "#000000"
+ * @param hex - "#000000"
  * @returns hsl object
  */
 export function hexToHsl(hex: string) {

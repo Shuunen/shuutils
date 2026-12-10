@@ -11,9 +11,9 @@ import { invariant } from './invariant.ts'
  * Example without timezone
  * in  : dateToIsoString(new Date(), { removeTimezone: true })
  * out : "2018-09-03T15:24:00.366"
- * @param date input date
- * @param options the options
- * @param options.removeTimezone remove the last z ?
+ * @param date - input date
+ * @param options - the options
+ * @param options.removeTimezone - remove the last z ?
  * @returns string like : "2018-09-03T15:24:00.366Z"
  */
 export function dateToIsoString(date: Readonly<Date>, { removeTimezone = false }: Readonly<{ removeTimezone?: boolean }> = {}) {
@@ -25,7 +25,7 @@ export function dateToIsoString(date: Readonly<Date>, { removeTimezone = false }
 
 /**
  * Format a date to ISO without time
- * @param date input date
+ * @param date - input date
  * @returns string like : "2019-12-31"
  */
 export function dateIso10(date: Readonly<Date> = new Date()): NonNullable<string> {
@@ -37,7 +37,7 @@ export function dateIso10(date: Readonly<Date> = new Date()): NonNullable<string
 /**
  * Strip the seconds, milliseconds and timezone from an ISO date string
  *
- * @param date  the ISO date string
+ * @param date  - the ISO date string
  * @returns ex: `2025-06-26T12:34`
  */
 export function dateIsoStripSecondsZone(date: string) {
@@ -53,7 +53,7 @@ const invalidDateLabel = 'N/A'
 
 /**
  * Parse a date as UTC, a date-only string is parsed at midnight UTC instead of local time
- * @param date the date to parse
+ * @param date - the date to parse
  * @returns the parsed date
  */
 export function parseAsUTC(date: Date | string | number): Date {
@@ -73,7 +73,7 @@ export function parseAsUTC(date: Date | string | number): Date {
 
 /**
  * Strip the seconds, milliseconds and timezone from an ISO date string
- * @param date  the ISO date as a string or a Date object
+ * @param date  - the ISO date as a string or a Date object
  * @param options - {
  *   withTime?: boolean; // Whether to include the time (hours:minutes) in the output. Defaults to `true`.
  *   acceptPartialDate?: boolean; // Whether to accept partial dates like "2025" or "2025-12". Defaults to `false`. If true and the date is partial, the output is handled by `partialDateDisplay`.
@@ -171,7 +171,7 @@ export function buildIsoFromLocal(datePart: string, timePart: string): string {
 /**
  * Check if the date is valid
  *
- * @param date  the date
+ * @param date  - the date
  * @returns ex: `true`
  */
 export function isValidDate(date: Date | undefined) {

@@ -6,9 +6,9 @@ type DomContent = Node | Node[] | string
 
 /**
  * Generate a dom element
- * @param type the type of the element, like 'div' or 'span'
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param type - the type of the element, like 'div' or 'span'
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated dom element
  */
 export function dom<Tag extends keyof HTMLElementTagNameMap>(type: Tag, classes = '', content: DomContent = '') {
@@ -23,9 +23,9 @@ export function dom<Tag extends keyof HTMLElementTagNameMap>(type: Tag, classes 
 
 /**
  * Generate an image <img> element
- * @param classes the custom classes to add to the element
- * @param source the source of the image
- * @param alt the alt text of the image
+ * @param classes - the custom classes to add to the element
+ * @param source - the source of the image
+ * @param alt - the alt text of the image
  * @returns the generated image element
  */
 export function img(classes: string, source: string, alt: string) {
@@ -37,7 +37,7 @@ export function img(classes: string, source: string, alt: string) {
 
 /**
  * Generate an icon element with a <i> tag
- * @param classes the custom classes to add to the element
+ * @param classes - the custom classes to add to the element
  * @returns the generated icon element
  */
 export function icon(classes = '') {
@@ -46,11 +46,11 @@ export function icon(classes = '') {
 
 /**
  * Generate a link <a> element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
- * @param href the href of the link
- * @param options the options
- * @param options.newTab true if the link should open in a new tab
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
+ * @param href - the href of the link
+ * @param options - the options
+ * @param options.newTab - true if the link should open in a new tab
  * @returns the generated link element
  */
 // oxlint-disable-next-line max-params
@@ -64,8 +64,8 @@ export function link(classes: string, content: DomContent, href: string, { newTa
 
 /**
  * Generate a paragraph <p> element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated paragraph element
  */
 export function text(classes: string, content: DomContent = '') {
@@ -74,8 +74,8 @@ export function text(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <strong> element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated strong element
  */
 export function strong(classes: string, content: DomContent = '') {
@@ -84,8 +84,8 @@ export function strong(classes: string, content: DomContent = '') {
 
 /**
  * Generate an emphasis <em> element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated emphasis element
  */
 export function em(classes: string, content: DomContent = '') {
@@ -94,8 +94,8 @@ export function em(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <small> element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated small element
  */
 export function small(classes: string, content: DomContent = '') {
@@ -104,8 +104,8 @@ export function small(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <h1> heading element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated heading element
  */
 export function h1(classes: string, content: DomContent = '') {
@@ -114,8 +114,8 @@ export function h1(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <h2> heading element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated heading element
  */
 export function h2(classes: string, content: DomContent = '') {
@@ -124,8 +124,8 @@ export function h2(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <h3> heading element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated heading element
  */
 export function h3(classes: string, content: DomContent = '') {
@@ -134,8 +134,8 @@ export function h3(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <ul> list element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated list element
  */
 export function ul(classes: string, content: DomContent = '') {
@@ -144,8 +144,8 @@ export function ul(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <li> element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated list element
  */
 export function li(classes: string, content: DomContent = '') {
@@ -154,8 +154,8 @@ export function li(classes: string, content: DomContent = '') {
 
 /**
  * Generate a <div> element
- * @param classes the custom classes to add to the element
- * @param content the content of the element, can be a string, another dom element or an array of dom elements
+ * @param classes - the custom classes to add to the element
+ * @param content - the content of the element, can be a string, another dom element or an array of dom elements
  * @returns the generated div element
  */
 export function div(classes: string, content: DomContent = '') {
@@ -164,7 +164,7 @@ export function div(classes: string, content: DomContent = '') {
 
 /**
  * Generate a link to a css/stylesheet file
- * @param href the href/src
+ * @param href - the href/src
  * @returns the link element, ex: &lt;link type="text/css" href="../styles.css" rel="stylesheet" />
  */
 export function css(href: string) {
@@ -192,16 +192,16 @@ export type SelectedElement<Selector extends string> = Selector extends `${strin
 
 /**
  * QuerySelector wrapper with a short-hand syntax, the element type is inferred from the selector tag
- * @param selector the css-like selector to find the element
- * @param context the dom context to search in
+ * @param selector - the css-like selector to find the element
+ * @param context - the dom context to search in
  * @returns the element or undefined if not found
  * @example findOne('input[name="email"]')?.value
  */
 export function findOne<Selector extends string>(selector: Selector, context?: Document | HTMLElement): SelectedElement<Selector> | undefined
 /**
  * QuerySelector wrapper with a short-hand syntax, for selectors without a tag
- * @param selector the css-like selector to find the element
- * @param context the dom context to search in
+ * @param selector - the css-like selector to find the element
+ * @param context - the dom context to search in
  * @returns the element or undefined if not found
  * @example findOne<HTMLInputElement>('.email')?.value
  */
@@ -209,8 +209,8 @@ export function findOne<Selector extends string>(selector: Selector, context?: D
 export function findOne<Type extends Element>(selector: string, context?: Document | HTMLElement): Type | undefined
 /**
  * QuerySelector wrapper with a short-hand syntax
- * @param selector the css-like selector to find the element
- * @param context the dom context to search in
+ * @param selector - the css-like selector to find the element
+ * @param context - the dom context to search in
  * @returns the element or undefined if not found
  */
 export function findOne(selector: string, context: Document | HTMLElement = document) {
@@ -219,24 +219,24 @@ export function findOne(selector: string, context: Document | HTMLElement = docu
 
 /**
  * QuerySelectorAll with a short-hand syntax that return an Array instead of NodeList, the element type is inferred from the selector tag
- * @param selector the css-like selector to find the elements
- * @param context the context to search in, document by default
+ * @param selector - the css-like selector to find the elements
+ * @param context - the context to search in, document by default
  * @returns array of found elements
  * @example findAll('input').map(input => input.value)
  */
 export function findAll<Selector extends string>(selector: Selector, context?: Document | HTMLElement): SelectedElement<Selector>[]
 /**
  * QuerySelectorAll with a short-hand syntax that return an Array instead of NodeList, for selectors without a tag
- * @param selector the css-like selector to find the elements
- * @param context the context to search in, document by default
+ * @param selector - the css-like selector to find the elements
+ * @param context - the context to search in, document by default
  * @returns array of found elements
  * @example findAll<HTMLInputElement>('.field').map(input => input.value)
  */
 export function findAll<Type extends Element>(selector: string, context?: Document | HTMLElement): Type[]
 /**
  * QuerySelectorAll with a short-hand syntax that return an Array instead of NodeList
- * @param selector the css-like selector to find the elements
- * @param context the context to search in, document by default
+ * @param selector - the css-like selector to find the elements
+ * @param context - the context to search in, document by default
  * @returns array of found elements
  */
 export function findAll(selector: string, context: Document | HTMLElement = document) {
@@ -245,10 +245,10 @@ export function findAll(selector: string, context: Document | HTMLElement = docu
 
 /**
  * Wait for an element to exist in the DOM, checking right away then again after each wait
- * @param selector the css-like selector to find the element, ex: '#super-id' or '.a-class'
- * @param options the options
- * @param options.wait time to wait in ms between two tries, default 500ms
- * @param options.maxTries the number of tries before giving up, default 5
+ * @param selector - the css-like selector to find the element, ex: '#super-id' or '.a-class'
+ * @param options - the options
+ * @param options.wait - time to wait in ms between two tries, default 500ms
+ * @param options.maxTries - the number of tries before giving up, default 5
  * @returns a Result with the element, or an error once every try failed
  * @example const result = await waitToDetect('input[name="email"]', { maxTries: 10, wait: 200 })
  */
@@ -268,7 +268,7 @@ export async function waitToDetect<Selector extends string>(selector: Selector, 
  * ```
  * const scrollToHeight = debounce((element: HTMLElement) => scrollToHeightSync(element), 100)
  * ```
- * @param element the element to set height to
+ * @param element - the element to set height to
  */
 export async function scrollToHeightSync(element: HTMLElement) {
   const initial = element.style.height
@@ -281,7 +281,7 @@ export async function scrollToHeightSync(element: HTMLElement) {
 
 /**
  * Generate a backdrop element
- * @param classes the classes to add to the backdrop
+ * @param classes - the classes to add to the backdrop
  * @returns the backdrop element
  */
 export function backdrop(classes: string) {
@@ -290,7 +290,7 @@ export function backdrop(classes: string) {
 
 /**
  * Tw is a callee mock for tailwindcss, it will return the classes as a string
- * @param classes the classes to return
+ * @param classes - the classes to return
  * @returns the classes as a string
  */
 export function tw(classes: Readonly<string[]> | Readonly<TemplateStringsArray> | string) {

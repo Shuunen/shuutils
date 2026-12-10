@@ -1,7 +1,7 @@
 /**
  * Debounce any function, the returned function resolves with the result of the last call
- * @param method the function to debounce
- * @param waitFor the time to wait before calling the function
+ * @param method - the function to debounce
+ * @param waitFor - the time to wait before calling the function
  * @returns a promise with a resolve type of the original function's return type
  */
 export function debounce<Method extends (...parameters: Parameters<Method>) => ReturnType<Method>>(method: Method, waitFor: number) {

@@ -2,7 +2,7 @@
 /**
  * Creates a function that memoizes the result of `callback`
  * @copyright inspired from Angus Croll package `just-memoize` under MIT License Copyright (c) 2016-2023
- * @param callback the function to memoize
+ * @param callback - the function to memoize
  * @returns a memoized function
  */
 export function memoize<Callback extends (...arguments_: Parameters<Callback>) => unknown>(callback: Callback) {
@@ -11,7 +11,7 @@ export function memoize<Callback extends (...arguments_: Parameters<Callback>) =
   const cache: Record<string, ReturnType<Callback>> = {}
   /**
    * The memoized function
-   * @param parameters the arguments to pass to the callback
+   * @param parameters - the arguments to pass to the callback
    * @returns the result of the callback
    */
   function memoized(...parameters: Parameters<Callback>) {

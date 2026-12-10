@@ -7,6 +7,8 @@ Versions before `11.0.0` are listed in the [git tags](https://github.com/Shuunen
 
 ### Changed
 
+- Update the dependencies, pnpm to 12.28.0 and Node to 26.15.0, which also fixes the `cross-spawn` and `ws` advisories
+- Turn off the oxlint `vitest/padding-around-all` and `vitest/padding-around-expect-groups` rules, put a hyphen before the `@param` descriptions and read the base64 parts into local constants
 - Drop the redundant `#readme` from the package homepage
 - Use the full author name in the license
 - Remove the `version` script that wrote the `VERSION` file with `node`
