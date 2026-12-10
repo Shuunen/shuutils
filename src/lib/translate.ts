@@ -11,7 +11,7 @@ const langRegex = /^\/(?<lang>en|fr)\//u
 
 /**
  * Get the language from the path
- * @param path the path to get the language from, like "/en/contact"
+ * @param path - the path to get the language from, like "/en/contact"
  * @returns the language, like "en"
  */
 export function getLangFromPath(path: string) {
@@ -21,8 +21,8 @@ export function getLangFromPath(path: string) {
 
 /**
  * Handle pluralization
- * @param translated the translated string, like "1 item | {count} items"
- * @param data the data to fill the template, like { count: 3 }
+ * @param translated - the translated string, like "1 item | {count} items"
+ * @param data - the data to fill the template, like { count: 3 }
  * @returns the translated string, like "3 items"
  */
 export function handlePlural(translated: string, data?: Readonly<Record<string, unknown>>) {
@@ -40,9 +40,9 @@ export function handlePlural(translated: string, data?: Readonly<Record<string, 
 
 /**
  * Translate a message
- * @param lang the language to translate to, like "en" or "fr"
- * @param message the message to translate, like "hello world" or { en: "hello {name}", fr: "bonjour {name}" }
- * @param data the data to fill the template, like { name: "world" }
+ * @param lang - the language to translate to, like "en" or "fr"
+ * @param message - the message to translate, like "hello world" or { en: "hello {name}", fr: "bonjour {name}" }
+ * @param data - the data to fill the template, like { name: "world" }
  * @returns the translated message, like "hello world" or "bonjour world"
  */
 export function translate(lang: Lang, message: Readonly<Record<string, string>> | string, data?: Readonly<Record<string, unknown>>) {
@@ -54,8 +54,8 @@ export function translate(lang: Lang, message: Readonly<Record<string, string>> 
 
 /**
  * Translate a path
- * @param path the path to translate, like "/en/contact"
- * @param targetLang the target language to translate to, like "fr"
+ * @param path - the path to translate, like "/en/contact"
+ * @param targetLang - the target language to translate to, like "fr"
  * @returns the translated path, like "/fr/contact"
  */
 export function localePath(path: string, targetLang: Lang = defaultLang) {
@@ -66,7 +66,7 @@ export function localePath(path: string, targetLang: Lang = defaultLang) {
 
 /**
  * Get a translator
- * @param lang the language to translate to, like "en" or "fr"
+ * @param lang - the language to translate to, like "en" or "fr"
  * @returns the translator function
  * @example const $t = getTranslator('en')
  */

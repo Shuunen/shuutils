@@ -3,9 +3,9 @@ import { removeAccents } from './string-remove-accents.ts'
 
 /**
  * Clean a string from special characters
- * @param sentence like "Hello, my name is John Doe !"
- * @param options the options
- * @param options.lowercase lowercase the output, default true
+ * @param sentence - like "Hello, my name is John Doe !"
+ * @param options - the options
+ * @param options.lowercase - lowercase the output, default true
  * @returns cleaned string like "Hello my name is John Doe"
  */
 export function sanitize(sentence: string, { lowercase = true }: Readonly<{ lowercase?: boolean }> = {}) {
@@ -21,7 +21,7 @@ export function sanitize(sentence: string, { lowercase = true }: Readonly<{ lowe
 
 /**
  * Slugify a string
- * @param string The input string, e.g. "Slug % ME with // Love !"
+ * @param string - The input string, e.g. "Slug % ME with // Love !"
  * @returns The slugified string, e.g. "slug-me-with-love"
  */
 export function slugify(string: string) {
@@ -33,9 +33,9 @@ export function slugify(string: string) {
 
 /**
  * Transform the first letter of a string into capital
- * @param string `"hello John"`
- * @param options the options
- * @param options.lowercaseRest lowercase the rest of the string
+ * @param string - `"hello John"`
+ * @param options - the options
+ * @param options.lowercaseRest - lowercase the rest of the string
  * @returns `"Hello John"`
  */
 export function capitalize(string: string, { lowercaseRest = false }: Readonly<{ lowercaseRest?: boolean }> = {}) {
@@ -46,9 +46,9 @@ export function capitalize(string: string, { lowercaseRest = false }: Readonly<{
 
 /**
  * Ellipsis after a specific amount of words
- * @param stringIn `"Hello my dear friend"`
- * @param maxWords 3 for example
- * @param addDots active by default, will add ellipsis dots at the end if input string is cut
+ * @param stringIn - `"Hello my dear friend"`
+ * @param maxWords - 3 for example
+ * @param addDots - active by default, will add ellipsis dots at the end if input string is cut
  * @returns `"Hello my dear..."`
  */
 export function ellipsisWords(stringIn = '', maxWords = 5, addDots = true) {
@@ -60,8 +60,8 @@ export function ellipsisWords(stringIn = '', maxWords = 5, addDots = true) {
 
 /**
  * Ellipsis after a specific amount of characters
- * @param stringIn `"Hello my dear friend"`
- * @param maxLength 8 for example
+ * @param stringIn - `"Hello my dear friend"`
+ * @param maxLength - 8 for example
  * @returns `"Hello my..."`
  */
 export function ellipsis(stringIn = '', maxLength = 50) {
@@ -73,7 +73,7 @@ export function ellipsis(stringIn = '', maxLength = 50) {
 
 /**
  * Create a CRC32 table
- * @param length the length of the table
+ * @param length - the length of the table
  * @returns a table of 256 numbers
  */
 export function createCrc32Table(length = 256) {
@@ -92,7 +92,7 @@ export function createCrc32Table(length = 256) {
 /**
  * Generate a CRC32 checksum for a given string
  * https://dirask.com/posts/TypeScript-calculate-crc32-p2ZBKp
- * @param text the string to checksum
+ * @param text - the string to checksum
  * @returns the checksum like `3547`
  */
 export function crc32(text: string) {
@@ -115,7 +115,7 @@ export function crc32(text: string) {
 
 /**
  * Generate a checksum for a given string
- * @param string `"Hello my dear friend"`
+ * @param string - `"Hello my dear friend"`
  * @returns the checksum like `3547`
  */
 export function stringSum(string: string) {
@@ -124,7 +124,7 @@ export function stringSum(string: string) {
 
 /**
  * Check if the value is a string
- * @param value the value to check
+ * @param value - the value to check
  * @returns true if the value is a string
  */
 export function isString(value: unknown) {

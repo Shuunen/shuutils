@@ -1,8 +1,8 @@
 /**
  * Convert a multi-level deep object into a single-level, flatten, object
- * @param object the object to flatten
- * @param path optional, add a root path to all keys
- * @param separator optional, the character to join keys
+ * @param object - the object to flatten
+ * @param path - optional, add a root path to all keys
+ * @param separator - optional, the character to join keys
  * @returns object like `{ 'person.name': 'John Doe', 'person.age': 32 }`
  */
 export function flatten(object: Readonly<Record<string, unknown>>, path = '', separator = '.'): Record<string, unknown> {

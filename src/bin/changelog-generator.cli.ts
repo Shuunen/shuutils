@@ -10,7 +10,7 @@ const logger = new Logger({ minimumLevel: import.meta.main ? '3-info' : '7-error
 const commitRegex = /(?<ticket>\w+-\d+)[ :]+(?<type>\w+(?<scope>\([\w-]+\))?: ?)?(?<message>.+)/
 
 /**
- * @param {string} commitLine single commit line to be parsed
+ * @param {string} commitLine - single commit line to be parsed
  * @returns an object with {date, hash, message, ticket} or undefined depending on the retrievable information from the commit itself
  */
 export function parseSingleCommit(commitLine: string) {
@@ -25,7 +25,7 @@ export function parseSingleCommit(commitLine: string) {
 
 /**
  * Read the git history and turn it into changelog entries
- * @param filters the commit prefixes to keep, all commits are kept if empty
+ * @param filters - the commit prefixes to keep, all commits are kept if empty
  * @returns the matching history lines
  */
 export function getHistory(filters: string[] = []) {
@@ -59,7 +59,7 @@ export function getReleaseVersion() {
 
 /**
  * Extract the output path from the command line arguments
- * @param args the command line arguments
+ * @param args - the command line arguments
  * @returns the output path
  * @throws {Error} if the --output argument is missing
  */
@@ -72,7 +72,7 @@ export function getOutput(args: string[] = process.argv) {
 
 /**
  * Extract the commit filters from the command line arguments
- * @param args the command line arguments
+ * @param args - the command line arguments
  * @returns the filters, or an empty list if the --filter argument is missing
  */
 export function getFilters(args: string[] = process.argv) {

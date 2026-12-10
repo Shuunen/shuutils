@@ -5,9 +5,9 @@ import { ellipsis } from './strings.ts'
 
 /**
  * Copy data to the clipboard
- * @param stuff the data to copy
- * @param options the options
- * @param options.log if true, will console log the data before copying
+ * @param stuff - the data to copy
+ * @param options - the options
+ * @param options.log - if true, will console log the data before copying
  * @returns a Result object
  */
 export async function copyToClipboard(stuff: number | Readonly<Record<string, unknown>> | readonly Readonly<Record<string, unknown>>[] | readonly string[] | string, { log = false }: Readonly<{ log?: boolean }> = {}) {
@@ -31,9 +31,9 @@ export async function copyToClipboard(stuff: number | Readonly<Record<string, un
 
 /**
  * Read the clipboard content
- * @param options the options
- * @param options.log if true, will console log the content of the clipboard
- * @param options.clipboard the clipboard to read from, default is navigator.clipboard
+ * @param options - the options
+ * @param options.log - if true, will console log the content of the clipboard
+ * @param options.clipboard - the clipboard to read from, default is navigator.clipboard
  * @returns the content of the clipboard
  */
 export async function readClipboard({ clipboard = globalThis.navigator?.clipboard, log = false }: Readonly<{ clipboard?: Readonly<Pick<Clipboard, 'readText'>>; log?: boolean }> = {}) {

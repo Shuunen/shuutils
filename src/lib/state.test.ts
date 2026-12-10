@@ -84,7 +84,7 @@ describe('state', () => {
     let callbackCalls = 0
     let callbackKey = ''
     /**
-     * @param updatedKey the key that has been updated
+     * @param updatedKey - the key that has been updated
      */
     function callbackB(updatedKey: string) {
       callbackCalls += 1

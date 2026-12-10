@@ -20,7 +20,8 @@ export const localStorageDriver = {
 export function createInMemoryDriver() {
   const memory: Record<string, unknown> = {}
   return {
-    // oxlint-disable-next-line typescript/no-dynamic-delete
+    // the void turns the boolean of delete into the undefined the Promise<void> of the driver expects
+    // oxlint-disable-next-line typescript/no-dynamic-delete, typescript/no-meaningless-void-operator
     delete: (key: string) => Promise.resolve(void delete memory[key]), // NOSONAR
     get: <Type>(key: string) => Promise.resolve(memory[key] as Type | undefined),
     set: <Type>(key: string, value: Type) => Promise.resolve((memory[key] = value)), // NOSONAR
@@ -29,8 +30,8 @@ export function createInMemoryDriver() {
 
 /**
  * Create a namespaced async storage on top of the given driver
- * @param name the namespace prefixing every key
- * @param driver the underlying async storage driver
+ * @param name - the namespace prefixing every key
+ * @param driver - the underlying async storage driver
  * @returns an async storage scoped to the given namespace
  */
 export function createAsyncStorage(name: string, driver: AsyncStorage) {

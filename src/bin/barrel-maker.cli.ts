@@ -11,7 +11,7 @@ const extensionRegex = /\.[^/.]+$/
 
 /**
  * Filters out unwanted files based on naming conventions
- * @param filename the name of the file to check
+ * @param filename - the name of the file to check
  * @returns true if the file is wanted, false otherwise
  */
 function filterFile(filename: string) {
@@ -28,7 +28,7 @@ function filterFile(filename: string) {
 
 /**
  * Removes the file extension from a filename
- * @param filename the name of the file, like "foobar.utils.ts"
+ * @param filename - the name of the file, like "foobar.utils.ts"
  * @returns the filename without its extension, like "foobar.utils"
  */
 function removeExtension(filename: string) {
@@ -44,11 +44,11 @@ type MakeProps = {
 
 /**
  * Creates a barrel file (index.ts) exporting all modules matching the target glob
- * @param options configuration options
- * @param options.header header to inject at the top of the generated file
- * @param options.target glob pattern for files to include
- * @param options.index output index file name
- * @param options.ext extension for output imports (optional)
+ * @param options - configuration options
+ * @param options.header - header to inject at the top of the generated file
+ * @param options.target - glob pattern for files to include
+ * @param options.index - output index file name
+ * @param options.ext - extension for output imports (optional)
  * @returns result object with content and out on success, or error message on failure
  * @example bun barrel-maker.cli.ts --target="./lib/*.ts" --header='Copyright 2025 ACME' --ext=".js"
  */
@@ -66,7 +66,7 @@ export async function make({ header, target, index = 'index.ts', ext }: MakeProp
 
 /**
  * Main entry point for the barrel-maker CLI
- * @param argv the command line arguments
+ * @param argv - the command line arguments
  * @returns result object with content, files, and out on success, or error message on failure
  */
 export function main(argv: string[]) {

@@ -9,7 +9,7 @@ const entryId = '\0tree-shake-entry'
 
 /**
  * Build a file using rolldown, the bundler behind tsdown
- * @param contents the contents of the file, importing from "shuutils"
+ * @param contents - the contents of the file, importing from "shuutils"
  * @returns {Promise<string>} the result of the build, ready for snapshot testing
  */
 async function build(contents: string) {

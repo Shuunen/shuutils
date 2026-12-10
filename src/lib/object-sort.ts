@@ -11,8 +11,8 @@ type IndexedObject = Record<string, unknown>
 
 /**
  * Returns a copy of the passed array, with all nested objects within it sorted deeply by their keys, without mangling any nested arrays.
- * @param subject the unsorted array
- * @param comparator an optional comparator for sorting keys of objects
+ * @param subject - the unsorted array
+ * @param comparator - an optional comparator for sorting keys of objects
  * @returns the new sorted array
  */
 export function arraySort<ArrayType extends unknown[]>(subject: ArrayType, comparator?: KeyComparator) {
@@ -30,8 +30,8 @@ export function arraySort<ArrayType extends unknown[]>(subject: ArrayType, compa
 
 /**
  * Returns a copy of the passed object, with all nested objects within it sorted deeply by their keys, without mangling any nested arrays inside of it.
- * @param subject the unsorted object
- * @param comparator an optional comparator for sorting keys of objects
+ * @param subject - the unsorted object
+ * @param comparator - an optional comparator for sorting keys of objects
  * @returns the new sorted object
  */
 export function objectSort<ObjectType extends IndexedObject>(subject: ObjectType, comparator?: KeyComparator) {

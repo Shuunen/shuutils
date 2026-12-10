@@ -30,7 +30,7 @@ function toastShow(element: HTMLElement, delay = 100) {
 
 /**
  * Returns the style for the toast notification based on the type.
- * @param type the type of the toast notification
+ * @param type - the type of the toast notification
  * @returns the style for the toast notification
  */
 function toastStyle(type: 'error' | 'info' | 'success') {

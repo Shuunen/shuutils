@@ -5,9 +5,9 @@ const mimeTypeRegex = /:(?<mimeType>[^;]+);/ // NOSONAR
 /**
  * Convert a base64 string to a `File` instance.
  *
- * @param base64 the base64 string
- * @param filename the output filename with extension
- * @param checkExtension if false, does not check if the filename contains extension
+ * @param base64 - the base64 string
+ * @param filename - the output filename with extension
+ * @param checkExtension - if false, does not check if the filename contains extension
  * @returns the base64 string
  */
 export function base64ToFile(base64: string, filename: string, checkExtension = true) {

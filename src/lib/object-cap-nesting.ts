@@ -1,7 +1,7 @@
 /**
  * Cap the nesting level of an object
- * @param object the object to cap
- * @param maxLevel like : `2`, the top level object is always kept, so values below 1 act like 1
+ * @param object - the object to cap
+ * @param maxLevel - like : `2`, the top level object is always kept, so values below 1 act like 1
  * @returns item like : `{ name : "Pine" }`
  */
 export function capNesting(object: Readonly<Record<string, unknown>>, maxLevel = 3) {

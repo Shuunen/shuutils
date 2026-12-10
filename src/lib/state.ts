@@ -5,9 +5,9 @@ type StateCallback = (() => void) | ((updatedKey: string, updatedValue?: unknown
 
 /**
  * Creates a state object that can be watched for changes, and optionally sync in a storage object
- * @param data The initial state object
- * @param stateStorage The storage object to sync with
- * @param onlyStoreKeys The keys to sync with the storage object, if empty all keys will be synced
+ * @param data - The initial state object
+ * @param stateStorage - The storage object to sync with
+ * @param onlyStoreKeys - The keys to sync with the storage object, if empty all keys will be synced
  * @returns The state object and a watch function
  */
 export function createState<State extends object>(data: State, stateStorage?: ShuutilsStorage, onlyStoreKeys: Array<keyof State> = []) {

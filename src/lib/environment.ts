@@ -1,6 +1,6 @@
 /**
  * Check if the environment is a dev environment
- * @param isEnvDev env var
+ * @param isEnvDev - env var
  * @returns true if the environment is a dev environment
  */
 export function isDevEnvironment(isEnvDev = import.meta.env?.DEV) {
@@ -9,8 +9,8 @@ export function isDevEnvironment(isEnvDev = import.meta.env?.DEV) {
 
 /**
  * check if app is deployed in dev namespace
- * @param isEnvDev env var
- * @param envSubDev env var for dev subdomain
+ * @param isEnvDev - env var
+ * @param envSubDev - env var for dev subdomain
  * @returns true if App is deployed in Dev namespace
  */
 export function isDeployedInDevNamespace(isEnvDev = import.meta.env?.DEV, envSubDev = import.meta.env?.VITE_DEV_SUBDOMAIN) {
@@ -21,7 +21,7 @@ export function isDeployedInDevNamespace(isEnvDev = import.meta.env?.DEV, envSub
 
 /**
  * Check if the environment is a test environment
- * @param glob optional, the global object to check, default is globalThis
+ * @param glob - optional, the global object to check, default is globalThis
  * @returns true if the environment is a test environment
  */
 export function isTestEnvironment(glob: Record<string, unknown> = globalThis) {
@@ -38,7 +38,7 @@ export function isTestEnvironment(glob: Record<string, unknown> = globalThis) {
 
 /**
  * Check if the environment is a browser environment
- * @param userAgent optional, the user agent to check, default is navigator.userAgent
+ * @param userAgent - optional, the user agent to check, default is navigator.userAgent
  * @returns true if the environment is a browser environment
  */
 export function isBrowserEnvironment(userAgent = globalThis.navigator?.userAgent) {

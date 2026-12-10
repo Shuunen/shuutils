@@ -3,7 +3,7 @@ import { Result, type ResultType } from './result.ts'
 
 /**
  * Convert a `File` instance to base64.
- * @param file the file instance
+ * @param file - the file instance
  * @returns the base64 string
  */
 export function fileToBase64(file: File): Promise<ResultType<string, string>> {

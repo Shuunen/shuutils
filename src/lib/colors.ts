@@ -15,9 +15,9 @@ export function isFirefox() {
 
 /**
  * Wrap a string with a color code
- * @param from the color code to start the color
- * @param to the color code to end the color
- * @param string the string to wrap
+ * @param from - the color code to start the color
+ * @param to - the color code to end the color
+ * @param string - the string to wrap
  * @returns the string with the color code
  */
 export function addColorCode(from: number, to: number, string: string) {
@@ -28,7 +28,7 @@ export function addColorCode(from: number, to: number, string: string) {
 
 /**
  * Reset the string color to the default terminal color
- * @param string the string to reset
+ * @param string - the string to reset
  * @returns the string with the reset color
  */
 export function reset(string: string) {
@@ -37,7 +37,7 @@ export function reset(string: string) {
 
 /**
  * Render a bold string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the bold decoration
  */
 export function bold(string: string) {
@@ -46,7 +46,7 @@ export function bold(string: string) {
 
 /**
  * Render a dim string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the dim decoration
  */
 export function dim(string: string) {
@@ -55,7 +55,7 @@ export function dim(string: string) {
 
 /**
  * Render a italic string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the italic decoration
  */
 export function italic(string: string) {
@@ -64,7 +64,7 @@ export function italic(string: string) {
 
 /**
  * Render a underline string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the underline decoration
  */
 export function underline(string: string) {
@@ -73,7 +73,7 @@ export function underline(string: string) {
 
 /**
  * Render a overline string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the overline decoration
  */
 export function overline(string: string) {
@@ -82,7 +82,7 @@ export function overline(string: string) {
 
 /**
  * Render an inverse string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the inverse decoration
  */
 export function inverse(string: string) {
@@ -91,7 +91,7 @@ export function inverse(string: string) {
 
 /**
  * Render a strike-through string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the strike-through decoration
  */
 export function strikeThrough(string: string) {
@@ -100,7 +100,7 @@ export function strikeThrough(string: string) {
 
 /**
  * Render a black string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the black color
  */
 export function black(string: string) {
@@ -109,7 +109,7 @@ export function black(string: string) {
 
 /**
  * Render a red string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the red color
  */
 export function red(string: string) {
@@ -118,7 +118,7 @@ export function red(string: string) {
 
 /**
  * Render a green string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the green color
  */
 export function green(string: string) {
@@ -127,7 +127,7 @@ export function green(string: string) {
 
 /**
  * Render a yellow string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the yellow color
  */
 export function yellow(string: string) {
@@ -136,7 +136,7 @@ export function yellow(string: string) {
 
 /**
  * Render a blue string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the blue color
  */
 export function blue(string: string) {
@@ -145,7 +145,7 @@ export function blue(string: string) {
 
 /**
  * Render a magenta string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the magenta color
  */
 export function magenta(string: string) {
@@ -154,7 +154,7 @@ export function magenta(string: string) {
 
 /**
  * Render a cyan string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the cyan color
  */
 export function cyan(string: string) {
@@ -163,7 +163,7 @@ export function cyan(string: string) {
 
 /**
  * Render a white string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the white color
  */
 export function white(string: string) {
@@ -172,7 +172,7 @@ export function white(string: string) {
 
 /**
  * Render a gray string for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the gray color
  */
 export function gray(string: string) {
@@ -181,7 +181,7 @@ export function gray(string: string) {
 
 /**
  * Render a string on a black background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the black background
  */
 export function bgBlack(string: string) {
@@ -190,7 +190,7 @@ export function bgBlack(string: string) {
 
 /**
  * Render a string on a red background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the red background
  */
 export function bgRed(string: string) {
@@ -199,7 +199,7 @@ export function bgRed(string: string) {
 
 /**
  * Render a string on a green background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the green background
  */
 export function bgGreen(string: string) {
@@ -208,7 +208,7 @@ export function bgGreen(string: string) {
 
 /**
  * Render a string on a yellow background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the yellow background
  */
 export function bgYellow(string: string) {
@@ -217,7 +217,7 @@ export function bgYellow(string: string) {
 
 /**
  * Render a string on a blue background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the blue background
  */
 export function bgBlue(string: string) {
@@ -226,7 +226,7 @@ export function bgBlue(string: string) {
 
 /**
  * Render a string on a magenta background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the magenta background
  */
 export function bgMagenta(string: string) {
@@ -235,7 +235,7 @@ export function bgMagenta(string: string) {
 
 /**
  * Render a string on a cyan background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the cyan background
  */
 export function bgCyan(string: string) {
@@ -244,7 +244,7 @@ export function bgCyan(string: string) {
 
 /**
  * Render a string on a white background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the white background
  */
 export function bgWhite(string: string) {
@@ -253,7 +253,7 @@ export function bgWhite(string: string) {
 
 /**
  * Render a string on a gray background for the terminal
- * @param string the string to render
+ * @param string - the string to render
  * @returns the string with the gray background
  */
 export function bgGray(string: string) {

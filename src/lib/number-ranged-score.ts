@@ -2,13 +2,13 @@ import { round } from './number-round.ts'
 
 /**
  * Get a ranged score
- * @param rules the rules to apply
- * @param rules.isHigherBetter if true, the higher the value, the higher the score
- * @param rules.scoreMax the maximum score
- * @param rules.scoreMin the minimum score
- * @param rules.valueMax the maximum value
- * @param rules.valueMin the minimum value
- * @param value the value to score
+ * @param rules - the rules to apply
+ * @param rules.isHigherBetter - if true, the higher the value, the higher the score
+ * @param rules.scoreMax - the maximum score
+ * @param rules.scoreMin - the minimum score
+ * @param rules.valueMax - the maximum value
+ * @param rules.valueMin - the minimum value
+ * @param value - the value to score
  * @returns the ranged score
  */
 export function rangedScore({ isHigherBetter, scoreMax, scoreMin, valueMax, valueMin }: Readonly<{ isHigherBetter: boolean; scoreMax: number; scoreMin: number; valueMax: number; valueMin: number }>, value: number) {

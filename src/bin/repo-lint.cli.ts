@@ -6,7 +6,7 @@ import { rules } from './repo-lint.rules.ts'
 
 /**
  * Run every rule on a single file, applying fixers when they provide one
- * @param filePath the file to lint
+ * @param filePath - the file to lint
  * @returns the list of issues found, empty when the file is clean
  */
 export function lintFile(filePath: string): string[] {
@@ -29,7 +29,7 @@ export function lintFile(filePath: string): string[] {
 
 /**
  * Resolve the `--target` glob from the command line into absolute TypeScript file paths
- * @param argv the command-line arguments
+ * @param argv - the command-line arguments
  * @returns the absolute paths of the files to lint
  */
 export async function getTargetFiles(argv: string[]): Promise<string[]> {
@@ -46,7 +46,7 @@ export async function getTargetFiles(argv: string[]): Promise<string[]> {
 
 /**
  * Entry point for the custom linter
- * @param argv the command-line arguments
+ * @param argv - the command-line arguments
  * @returns the report line when every file passes, throws otherwise
  */
 export async function main(argv: string[]) {

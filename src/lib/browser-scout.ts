@@ -55,7 +55,7 @@ export function getUserAgent() {
 
 /**
  * Get the browser version from a user agent string
- * @param userAgent the user agent string to parse
+ * @param userAgent - the user agent string to parse
  * @returns the browser version
  */
 export function getVersion(userAgent = getUserAgent()) {
@@ -69,7 +69,7 @@ export function getVersion(userAgent = getUserAgent()) {
 
 /**
  * Get the browser name from a user agent string
- * @param userAgent the user agent string to parse
+ * @param userAgent - the user agent string to parse
  * @returns the browser name
  */
 export function getBrowser(userAgent = getUserAgent()) {
@@ -80,7 +80,7 @@ export function getBrowser(userAgent = getUserAgent()) {
 
 /**
  * Get the operating system name from a user agent string
- * @param userAgent the user agent string to parse
+ * @param userAgent - the user agent string to parse
  * @returns the operating system name
  */
 export function getOperatingSystem(userAgent = getUserAgent()) {
@@ -91,7 +91,7 @@ export function getOperatingSystem(userAgent = getUserAgent()) {
 
 /**
  * Detect if the browser is running on mobile
- * @param userAgent the user agent like 'Mozilla/5.0...'
+ * @param userAgent - the user agent like 'Mozilla/5.0...'
  * @returns true if the browser is running on mobile
  */
 export function isMobile(userAgent = getUserAgent()) {
@@ -105,7 +105,7 @@ export function isMobile(userAgent = getUserAgent()) {
 
 /**
  * Return a report of the browser context
- * @param context the browser context like : browser: 'Chrome', version: '91.0.4472', ...
+ * @param context - the browser context like : browser: 'Chrome', version: '91.0.4472', ...
  * @returns a textual report like : - Browser: Chrome 91.0.4472 - Language: en-US...
  */
 export function browserReport(context: BrowserContext) {
@@ -124,9 +124,8 @@ export function browserReport(context: BrowserContext) {
 /**
  * Detect the browser context
  * @returns the context like { browser: 'Chrome', version: '91.0.4472', ... }
- // oxlint-disable-next-line require-returns-description
  * @copyright inspired from Ben Brooks Scholz https://github.com/benbscholz/detect Copyright (C) 2011
-*/
+ */
 export function browserContext() {
   const isBrowser = isBrowserEnvironment()
   const userAgent = getUserAgent()

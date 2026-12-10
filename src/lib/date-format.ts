@@ -17,9 +17,9 @@ const timeTokens: Record<string, (date: Date) => number> = {
 
 /**
  * Format a date to a specific format
- * @param date input date
- * @param format the format to use like : "yyyy-MM-dd" or "dd/MM/yyyy HH:mm:ss"
- * @param locale the locale to use, default is en-US
+ * @param date - input date
+ * @param format - the format to use like : "yyyy-MM-dd" or "dd/MM/yyyy HH:mm:ss"
+ * @param locale - the locale to use, default is en-US
  * @returns a string like : "2018-09-03"
  */
 export function formatDate(date: Readonly<Date>, format: string, locale = 'en-US') {

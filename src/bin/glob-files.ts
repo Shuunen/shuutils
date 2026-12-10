@@ -6,9 +6,9 @@ const singleBraceRegex = /\{(?<item>[^{},]*)\}/gu
 
 /**
  * List the paths matching a glob, using the native node glob
- * @param pattern the glob to match, like "src/*.ts" or "public/*.{js,css}"
- * @param options the options
- * @param options.filesOnly true to skip directories
+ * @param pattern - the glob to match, like "src/*.ts" or "public/*.{js,css}"
+ * @param options - the options
+ * @param options.filesOnly - true to skip directories
  * @returns the matching paths, relative to the current working directory
  */
 export async function globFiles(pattern: string, { filesOnly = false } = {}) {

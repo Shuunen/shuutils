@@ -1,6 +1,6 @@
 /**
  * Remove accents from a string
- * @param string the string to remove accents from
+ * @param string - the string to remove accents from
  * @returns the string without accents
  * @example utils.removeAccents('éàù') // returns 'eau'
  */

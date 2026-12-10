@@ -3,8 +3,8 @@ import { flatten } from './object-flatten.ts'
 
 /**
  * Fill mustaches in a given string
- * @param template The input string, like "Hello {{ name }} !".
- * @param data The input object, like { name: "world" }.
+ * @param template - The input string, like "Hello {{ name }} !".
+ * @param data - The input object, like { name: "world" }.
  * @returns The filled string, e.g. "Hello world !"
  */
 

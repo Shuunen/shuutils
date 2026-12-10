@@ -17,8 +17,8 @@ exports[`tree-shake > tree-shake test A 1`] = `
   // dist/shuutils.js
 /**
 * Return a random number between min & max (0 & 100 if no args)
-* @param min (optional) the return number minimum included value
-* @param max (optional) the return number maximum included value
+* @param min - (optional) the return number minimum included value
+* @param max - (optional) the return number maximum included value
 * @returns number like : 12
 */
 function randomNumber(min = 0, max = 100) {
@@ -49,7 +49,7 @@ exports[`tree-shake > tree-shake test B 1`] = `
   // dist/shuutils.js
 /**
 * Return an item from an array
-* @param items like : ["great", "place", "pine"]
+* @param items - like : ["great", "place", "pine"]
 * @returns item like : "pine"
 */
 function pickOne(items) {
@@ -65,8 +65,8 @@ function randomString() {
 }
 /**
 * Return a random number between min & max (0 & 100 if no args)
-* @param min (optional) the return number minimum included value
-* @param max (optional) the return number maximum included value
+* @param min - (optional) the return number minimum included value
+* @param max - (optional) the return number maximum included value
 * @returns number like : 12
 */
 function randomNumber(min = 0, max = 100) {
@@ -137,8 +137,8 @@ const timeAgoTuples = [
 /**
 * Make a date readable for us, poor humans
 * Kudos to https://coolaj86.com/articles/time-ago-in-under-50-lines-of-javascript/
-* @param input a date or a number of milliseconds
-* @param language the language to use, default is "en"
+* @param input - a date or a number of milliseconds
+* @param language - the language to use, default is "en"
 * @returns "a minute ago", "4 days ago"
 */
 function readableTimeAgo(input, language = "en") {
@@ -200,7 +200,7 @@ function toastShow(element, delay = 100) {
 }
 /**
 * Returns the style for the toast notification based on the type.
-* @param type the type of the toast notification
+* @param type - the type of the toast notification
 * @returns the style for the toast notification
 */
 function toastStyle(type) {

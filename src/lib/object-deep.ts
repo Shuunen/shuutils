@@ -2,9 +2,9 @@
  * Get a nested value from an object
  * @see https://github.com/developit/dlv/blob/master/index.js
  * @see https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/dlv/index.d.ts
- * @param object the object to get the value from
- * @param path the path to the value
- * @param defaultValue the default value to return if the path does not exist
+ * @param object - the object to get the value from
+ * @param path - the path to the value
+ * @param defaultValue - the default value to return if the path does not exist
  * @returns the value at the specified path
  */
 export function getNested(object: Record<string, unknown> | undefined, path: string | Array<string | number>, defaultValue?: unknown) {
@@ -18,9 +18,9 @@ export function getNested(object: Record<string, unknown> | undefined, path: str
 /**
  * Set a nested value on an object, creating intermediate objects / arrays as needed
  * @see https://github.com/lukeed/dset/blob/master/src/index.js
- * @param object the object to mutate
- * @param path the path of the value to set
- * @param value the value to set
+ * @param object - the object to mutate
+ * @param path - the path of the value to set
+ * @param value - the value to set
  */
 export function setNested(object: Record<string, unknown>, path: string | Array<string | number>, value: unknown) {
   const pathArray = typeof path === 'string' ? path.split('.') : path

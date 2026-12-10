@@ -12,7 +12,7 @@ const whitespaceRegex = /\s/u
 
 /**
  * Escape a placeholder so it is matched as is, not as a regex
- * @param placeholder the placeholder like "app.mark" or "mark(1)"
+ * @param placeholder - the placeholder like "app.mark" or "mark(1)"
  * @returns the escaped placeholder, ready to be used in a regex
  */
 function escapePlaceholder(placeholder: string) {
@@ -21,9 +21,9 @@ function escapePlaceholder(placeholder: string) {
 
 /**
  * Find the start of the tag holding a position, skipping a "<" inside an earlier attribute value like title="1<2"
- * @param content the string to look into
- * @param at the position inside the tag
- * @param tagRegex the regex the tag start must match, like /^<meta\b/u
+ * @param content - the string to look into
+ * @param at - the position inside the tag
+ * @param tagRegex - the regex the tag start must match, like /^<meta\b/u
  * @returns the "<" position, or -1 when the position is not inside such a tag
  */
 function tagStart(content: string, at: number, tagRegex: Readonly<RegExp>) {
@@ -37,8 +37,8 @@ function tagStart(content: string, at: number, tagRegex: Readonly<RegExp>) {
 
 /**
  * Find the ">" closing a tag, skipping the ones inside a quoted attribute value like x-show="count > 0"
- * @param content the string to look into
- * @param from a position inside the tag, outside any attribute value
+ * @param content - the string to look into
+ * @param from - a position inside the tag, outside any attribute value
  * @returns the ">" position, or -1 when the tag is not closed
  */
 function tagEnd(content: string, from: number) {
@@ -54,9 +54,9 @@ function tagEnd(content: string, from: number) {
 
 /**
  * List the tags holding an attribute, found with indexOf : a regex starting at every "<" backtracks quadratically on a big minified chunk
- * @param content the string to look into
- * @param attribute the attribute like 'id="app-mark"'
- * @param tagRegex the regex the tag start must match, like /^<meta\b/u
+ * @param content - the string to look into
+ * @param attribute - the attribute like 'id="app-mark"'
+ * @param tagRegex - the regex the tag start must match, like /^<meta\b/u
  * @yields {{ at: number, close: number, open: number }} the attribute position, and the tag "<" and ">" positions
  */
 function* tagsWith(content: string, attribute: string, tagRegex: Readonly<RegExp>) {
@@ -71,11 +71,11 @@ function* tagsWith(content: string, attribute: string, tagRegex: Readonly<RegExp
 
 /**
  * Replace the value captured by a regex with the d flag in a part of a string
- * @param content the whole string
- * @param offset where the part starts in the whole string
- * @param options the options
- * @param options.indices the indices of the part match, undefined when the part did not match
- * @param options.mark the mark to put in place of the value
+ * @param content - the whole string
+ * @param offset - where the part starts in the whole string
+ * @param options - the options
+ * @param options.indices - the indices of the part match, undefined when the part did not match
+ * @param options.mark - the mark to put in place of the value
  * @returns the string with the mark in place of the value, or undefined when the part did not match
  */
 function replaceValue(content: string, offset: number, { indices, mark }: Readonly<{ indices: RegExpIndicesArray | undefined; mark: string }>) {
@@ -86,9 +86,9 @@ function replaceValue(content: string, offset: number, { indices, mark }: Readon
 
 /**
  * Inject a mark as the text of the first element holding an attribute, like `<span id="placeholder">...</span>`
- * @param content the string to inject the mark in
- * @param attribute the attribute like 'id="app-mark"'
- * @param mark the mark to inject
+ * @param content - the string to inject the mark in
+ * @param attribute - the attribute like 'id="app-mark"'
+ * @param mark - the mark to inject
  * @returns the string with the mark injected
  */
 function injectInElement(content: string, attribute: string, mark: string) {
@@ -102,9 +102,9 @@ function injectInElement(content: string, attribute: string, mark: string) {
 
 /**
  * Inject a mark in the content attribute of the first meta holding an attribute, with the content attribute after or before it
- * @param content the string to inject the mark in
- * @param attribute the attribute like 'name="app-mark"'
- * @param mark the mark to inject
+ * @param content - the string to inject the mark in
+ * @param attribute - the attribute like 'name="app-mark"'
+ * @param mark - the mark to inject
  * @returns the string with the mark injected
  */
 function injectInMeta(content: string, attribute: string, mark: string) {
@@ -124,9 +124,9 @@ function injectInMeta(content: string, attribute: string, mark: string) {
 
 /**
  * Inject a mark as the children of the first jsx call holding an attribute, like `r.jsx("span",{id:"placeholder"})`
- * @param content the string to inject the mark in
- * @param attribute the attribute like 'id:"app-mark"'
- * @param mark the mark to inject
+ * @param content - the string to inject the mark in
+ * @param attribute - the attribute like 'id:"app-mark"'
+ * @param mark - the mark to inject
  * @returns the string with the mark injected, a children already injected by a previous run is replaced
  */
 function injectInJsx(content: string, attribute: string, mark: string) {
@@ -153,9 +153,9 @@ function injectInJsx(content: string, attribute: string, mark: string) {
 /**
  * Inject a mark in a string at a specific placeholder locations like
  * `__placeholder__` or `<div id="placeholder">...</div>` or `<meta name="placeholder" content="..." />`
- * @param content the string to inject the mark in
- * @param placeholder the placeholder to replace
- * @param mark the mark to inject
+ * @param content - the string to inject the mark in
+ * @param placeholder - the placeholder to replace
+ * @param mark - the mark to inject
  * @returns the new string with the mark injected
  */
 export function injectMark(content: string, placeholder: string, mark: string) {
@@ -171,8 +171,8 @@ export function injectMark(content: string, placeholder: string, mark: string) {
 
 /**
  * Count the placeholder-shaped usages in a string, the ones injectMark replaces and the near ones it does not, like a single quoted id
- * @param content the string to look into
- * @param placeholder the placeholder to count
+ * @param content - the string to look into
+ * @param placeholder - the placeholder to count
  * @returns the number of placeholder-shaped usages, the bare placeholder word and a css selector like `[name="placeholder"]` do not count
  * @example countPlaceholders('<span id="app-mark"></span> __app-mark__', 'app-mark') // 2
  */

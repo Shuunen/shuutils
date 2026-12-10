@@ -2,7 +2,7 @@ import { Logger } from './logger.ts'
 
 /**
  * Get a cookie value by name, using the CookieStore API when available and falling back to document.cookie
- * @param name the name of the cookie to read
+ * @param name - the name of the cookie to read
  * @returns the cookie value or undefined if not found
  */
 export async function getCookieValueByName(name: string): Promise<string | undefined> {

@@ -2,9 +2,9 @@ import { nbMsInDay, nbMsInHour, nbMsInMinute, nbMsInMonth, nbMsInSecond, nbMsInY
 
 /**
  * Make a date readable for us, poor humans
- * @param input a date or a number of milliseconds
- * @param options the options
- * @param options.short true to return a short version like "3d" instead of "3 days"
+ * @param input - a date or a number of milliseconds
+ * @param options - the options
+ * @param options.short - true to return a short version like "3d" instead of "3 days"
  * @returns "1 minute", "4 months" or "1min", "4mon"
  * @example readableTime(3 * nbMsInDay) // "3 days"
  * @example readableTime(3 * nbMsInDay, { short: true }) // "3d"

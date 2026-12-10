@@ -3,8 +3,8 @@ import { sleep } from './sleep.ts'
 
 /**
  * Fill an input like a human would do
- * @param input the HTMLInputElement to fill
- * @param value the value to fill
+ * @param input - the HTMLInputElement to fill
+ * @param value - the value to fill
  * @returns nothing
  * @example await utils.fillLikeHuman(input, 'hello world')
  */

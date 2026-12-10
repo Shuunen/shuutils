@@ -3,7 +3,7 @@ import type { Mutable } from './types.ts'
 
 /**
  * Clone a value with structuredClone, or keep it as is when it cannot be cloned
- * @param value the value to clone, like a date, a regex or a typed array
+ * @param value - the value to clone, like a date, a regex or a typed array
  * @returns the clone, or the value itself
  */
 function cloneOrKeep(value: object) {
@@ -16,9 +16,9 @@ function cloneOrKeep(value: object) {
 
 /**
  * Copy a map or a set, deep copying its keys and values
- * @param value the map or set to copy
- * @param seen the copies already made, to keep shared and circular references
- * @param copyItem the function to deep copy each key and value
+ * @param value - the map or set to copy
+ * @param seen - the copies already made, to keep shared and circular references
+ * @param copyItem - the function to deep copy each key and value
  * @returns the copy
  */
 function copyCollection(value: ReadonlyMap<unknown, unknown> | ReadonlySet<unknown>, seen: WeakMap<object, unknown>, copyItem: (item: unknown) => unknown) {
@@ -36,8 +36,8 @@ function copyCollection(value: ReadonlyMap<unknown, unknown> | ReadonlySet<unkno
 
 /**
  * Deep copy a value that structuredClone refuses, like an object holding a function
- * @param value the value to copy
- * @param seen the copies already made, to keep shared and circular references
+ * @param value - the value to copy
+ * @param seen - the copies already made, to keep shared and circular references
  * @returns the copy, where functions are the very same references
  */
 function deepCopy(value: unknown, seen: WeakMap<object, unknown>): unknown {
@@ -62,7 +62,7 @@ function deepCopy(value: unknown, seen: WeakMap<object, unknown>): unknown {
 
 /**
  * Return a deep copy of an object or array
- * @param object an object or array to clone
+ * @param object - an object or array to clone
  * @returns the copy, when the object holds a function the copy holds the very same function and the rest is copied
  */
 export function clone<Type>(object: Readonly<Type>) {

@@ -19,7 +19,7 @@ const maxStoredLogs = 1000
 
 /**
  * Clean stuff to log
- * @param stuff the things to log
+ * @param stuff - the things to log
  * @returns the cleaned log line
  * @example clean(['Hello', { name: "world" }, 42]) // "Hello { "name": "world" } 42"
  */
@@ -112,7 +112,7 @@ export class Logger {
 
   /**
    * Create a new Logger instance
-   * @param options optional, LoggerOptions
+   * @param options - optional, LoggerOptions
    */
   public constructor(options?: Readonly<Partial<LoggerOptions>>) {
     if (options) this.options = { ...this.options, ...options }
@@ -201,8 +201,8 @@ export class Logger {
 
   /**
    * Log a message
-   * @param prefixes the prefixes to add before the message
-   * @param stuff the things to log
+   * @param prefixes - the prefixes to add before the message
+   * @param stuff - the things to log
    */
   #log(prefixes: string[], stuff: Readonly<unknown[]>) {
     if (this.options.willOutputToConsole) consoleLog(prefixes.join(' '), ...stuff)
@@ -210,10 +210,10 @@ export class Logger {
 
   /**
    * Log a message if log level allows it
-   * @param prefix the prefix to add before the message
-   * @param level the log level to check
-   * @param stuff the things to log
-   * @param color a function to colorize the prefix
+   * @param prefix - the prefix to add before the message
+   * @param level - the log level to check
+   * @param stuff - the things to log
+   * @param color - a function to colorize the prefix
    * @example logger.logIf('debug', '1-debug', ['Hello', 'world', 42])
    */
   // oxlint-disable-next-line max-params
@@ -237,7 +237,7 @@ export class Logger {
 
   /**
    * Check if a log should be output
-   * @param level the log level to check
+   * @param level - the log level to check
    * @returns true if the log should be output
    */
   #shouldLog(level: LogLevel) {
@@ -246,7 +246,7 @@ export class Logger {
 
   /**
    * Log a debug message
-   * @param stuff the things to log
+   * @param stuff - the things to log
    * @example logger.debug('Hello world')
    */
   public debug(...stuff: Readonly<unknown[]>) {
@@ -269,7 +269,7 @@ export class Logger {
 
   /**
    * Log an error message
-   * @param stuff the things to log (will be red, such original)
+   * @param stuff - the things to log (will be red, such original)
    * @example logger.error('Something went wrong')
    */
   public error(...stuff: Readonly<unknown[]>) {
@@ -279,7 +279,7 @@ export class Logger {
 
   /**
    * Log a fix message
-   * @param stuff the things to log
+   * @param stuff - the things to log
    * @example logger.fix('This is a fix')
    */
   public fix(...stuff: Readonly<unknown[]>) {
@@ -288,7 +288,7 @@ export class Logger {
 
   /**
    * Log a good message
-   * @param stuff the things to log (will be green, as expected)
+   * @param stuff - the things to log (will be green, as expected)
    * @example logger.good('Everything went well')
    */
   public good(...stuff: Readonly<unknown[]>) {
@@ -297,7 +297,7 @@ export class Logger {
 
   /**
    * Log an info message
-   * @param stuff the things to log
+   * @param stuff - the things to log
    * @example logger.info('Hello ¯\_(ツ)_/¯')
    */
   public info(...stuff: Readonly<unknown[]>) {
@@ -306,7 +306,7 @@ export class Logger {
 
   /**
    * Log an error message and show a toast
-   * @param stuff the things to log (will be red, such original)
+   * @param stuff - the things to log (will be red, such original)
    * @example logger.error('Something went wrong')
    */
   public showError(...stuff: Readonly<unknown[]>) {
@@ -319,7 +319,7 @@ export class Logger {
 
   /**
    * Log an info message and show a toast
-   * @param stuff the things to log
+   * @param stuff - the things to log
    * @example logger.info('Hello ¯\_(ツ)_/¯')
    */
   public showInfo(...stuff: Readonly<unknown[]>) {
@@ -332,7 +332,7 @@ export class Logger {
 
   /**
    * Log a success message and show a toast
-   * @param stuff the things to log
+   * @param stuff - the things to log
    * @example logger.success('Everything went well')
    */
   public showSuccess(...stuff: Readonly<unknown[]>) {
@@ -345,7 +345,7 @@ export class Logger {
 
   /**
    * Log a success message
-   * @param stuff the things to log (will be green, as expected)
+   * @param stuff - the things to log (will be green, as expected)
    * @example logger.success('Everything went well')
    * @alias good
    */
@@ -355,10 +355,10 @@ export class Logger {
 
   /**
    * Log a Result with appropriate levels
-   * @param message the common message to log before the Result
-   * @param result the Result to log
-   * @param okLevel the log level to use if the Result is ok, default is 'info'
-   * @param errorLevel the log level to use if the Result is error, default is 'error'
+   * @param message - the common message to log before the Result
+   * @param result - the Result to log
+   * @param okLevel - the log level to use if the Result is ok, default is 'info'
+   * @param errorLevel - the log level to use if the Result is error, default is 'error'
    * @example logger.result("update operation", result)
    * @example logger.result("another operation", result, 'success', 'warn')
    */
@@ -370,10 +370,10 @@ export class Logger {
 
   /**
    * Log a Result with appropriate levels and show a toast
-   * @param message the common message to log before the Result
-   * @param result the Result to log
-   * @param okLevel the log level to use if the Result is ok, default is 'info'
-   * @param errorLevel the log level to use if the Result is error, default is 'error'
+   * @param message - the common message to log before the Result
+   * @param result - the Result to log
+   * @param okLevel - the log level to use if the Result is ok, default is 'info'
+   * @param errorLevel - the log level to use if the Result is error, default is 'error'
    * @example logger.showResult("update operation", result)
    * @example logger.showResult("another operation", result, 'success', 'warn')
    */
@@ -393,8 +393,8 @@ export class Logger {
 
   /**
    * Log a truthy/falsy test assertion
-   * @param thing the thing to test for truthiness
-   * @param stuff the things to log
+   * @param thing - the thing to test for truthiness
+   * @param stuff - the things to log
    * @example logger.test(1 === 1, '1 is equal to 1') // will log : ✔️ 1 is equal to 1
    */
   public test(thing: unknown, ...stuff: Readonly<unknown[]>) {
@@ -406,7 +406,7 @@ export class Logger {
 
   /**
    * Log a warn message
-   * @param stuff the things to log
+   * @param stuff - the things to log
    * @example logger.warn('Something went wrong')
    */
   public warn(...stuff: Readonly<unknown[]>) {
@@ -415,7 +415,7 @@ export class Logger {
 
   /**
    * Set the context for the logger that will be happened at the end of the log line
-   * @param context the context to set
+   * @param context - the context to set
    * @example logger.setContext({ user: { id: 1, name: "John Doe" } })
    */
   public setContext(context: Record<string, unknown>) {

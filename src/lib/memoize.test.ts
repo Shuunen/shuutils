@@ -4,8 +4,8 @@ let addCalls = 0
 
 /**
  * Add two numbers
- * @param numberA the first number
- * @param numberB the second number
+ * @param numberA - the first number
+ * @param numberB - the second number
  * @returns the sum of the two numbers
  */
 function add(numberA: number, numberB: number) {
@@ -42,9 +42,9 @@ describe('memoize', () => {
 
   /**
    * Calculate the full name of a child
-   * @param firstName the first name of the child
-   * @param parentA the first parent
-   * @param parentB the second parent
+   * @param firstName - the first name of the child
+   * @param parentA - the first parent
+   * @param parentB - the second parent
    * @returns the full name of the child
    */
   function childName(firstName: string, parentA: Readonly<Parent>, parentB: Readonly<Parent>) {

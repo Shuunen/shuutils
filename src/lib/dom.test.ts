@@ -6,7 +6,7 @@ if (!GlobalRegistrator.isRegistered) GlobalRegistrator.register()
 
 /**
  * Find an element from a selector only known at runtime
- * @param selector the css selector
+ * @param selector - the css selector
  * @returns the element or undefined
  */
 function findDynamic(selector: string) {

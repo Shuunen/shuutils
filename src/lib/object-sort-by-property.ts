@@ -6,8 +6,8 @@ import { isNil } from './is-nil.ts'
  * ```js
  * persons.sort(byProperty('name'))
  * ```
- * @param property the property to sort by
- * @param order the order to sort, default is ascending
+ * @param property - the property to sort by
+ * @param order - the order to sort, default is ascending
  * @returns the sorted array
  */
 export function byProperty<Type extends Record<string, unknown>>(property: string, order: '' | 'asc' | 'desc' = '') {

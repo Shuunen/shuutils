@@ -2,7 +2,7 @@ import { nbSpacesIndent } from './constants.ts'
 
 /**
  * Clean dynamic data from a string
- * @param text the string to clean
+ * @param text - the string to clean
  * @returns the cleaned string
  */
 function clean(text: string) {
@@ -21,7 +21,7 @@ function clean(text: string) {
 
 /**
  * Align & clean dynamic data & operating system related stuff that can mess-up the snaps
- * @param content the string to clean
+ * @param content - the string to clean
  * @returns the content aligned for snapshots
  * @example alignForSnap('Lu et approuvé le 16/05/2024 17:36:32') // => 'Lu et approuvé le xx/xx/xxxx xx:xx:xx'
  * @example alignForSnap({ value: '\\documents\\my-file.pdf' }) // => '{ "value": "/documents/my-file.pdf" }'

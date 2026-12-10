@@ -1,8 +1,8 @@
 /**
  * Returns a throttled function that will be called at most once every `timeout` milliseconds.
  * @copyright inspired from https://www.matthewgerstman.com/tech/throttle-and-debounce
- * @param callback the function to throttle
- * @param timeout the time to wait before each function call
+ * @param callback - the function to throttle
+ * @param timeout - the time to wait before each function call
  * @returns a throttled function
  */
 export function throttle<Arguments extends readonly unknown[]>(callback: (...arguments_: Arguments) => unknown, timeout: number): (...arguments_: Arguments) => void {

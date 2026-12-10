@@ -23,9 +23,9 @@ export function randomBoolean() {
 
 /**
  * Give an email from first and last name
- * @param first the first name
- * @param last the last name
- * @param isShort if true, the first name will be shortened to the first letter
+ * @param first - the first name
+ * @param last - the last name
+ * @param isShort - if true, the first name will be shortened to the first letter
  * @returns email like `mickael.scott@gmail.com`
  */
 export function randomEmail(first: string, last: string, isShort = randomBoolean()) {
@@ -37,8 +37,8 @@ export function randomEmail(first: string, last: string, isShort = randomBoolean
 
 /**
  * Return a random number between min & max (0 & 100 if no args)
- * @param min (optional) the return number minimum included value
- * @param max (optional) the return number maximum included value
+ * @param min - (optional) the return number minimum included value
+ * @param max - (optional) the return number maximum included value
  * @returns number like : 12
  */
 export function randomNumber(min = 0, max = 100) {

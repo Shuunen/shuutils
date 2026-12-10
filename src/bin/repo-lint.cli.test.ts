@@ -9,8 +9,8 @@ const argv = (...args: string[]) => ['node', 'repo-lint.cli.ts', ...args]
 
 /**
  * Write a file in the temp folder
- * @param name the file name
- * @param content the file content
+ * @param name - the file name
+ * @param content - the file content
  * @returns the absolute path of the written file
  */
 function write(name: string, content: string) {

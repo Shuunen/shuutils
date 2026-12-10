@@ -3,7 +3,7 @@ import { Result } from './result.ts'
 
 /**
  * Encode a string to base64
- * @param str String to encode
+ * @param str - String to encode
  * @returns Base64 encoded string
  */
 export function toBase64(str: string) {
@@ -12,7 +12,7 @@ export function toBase64(str: string) {
 
 /**
  * Convert a base64 character to percent-encoded string for URI decoding
- * @param char Single character from base64-decoded string
+ * @param char - Single character from base64-decoded string
  * @returns Percent-encoded string
  */
 export function base64CharToPercentEncoded(char: string) {
@@ -24,7 +24,7 @@ export function base64CharToPercentEncoded(char: string) {
 
 /**
  * Decode a base64 encoded string
- * @param b64 Base64 encoded string
+ * @param b64 - Base64 encoded string
  * @returns Decoded string
  */
 export function fromBase64(b64: string) {
@@ -40,7 +40,7 @@ export function fromBase64(b64: string) {
 
 /**
  * Encode data to be safely included in a URL for example as a query parameter or as storage
- * @param data Data to encode
+ * @param data - Data to encode
  * @returns Encoded data
  */
 export function encodeForUrl(data: unknown) {
@@ -49,7 +49,7 @@ export function encodeForUrl(data: unknown) {
 
 /**
  * Decode data from a URL
- * @param str Encoded data found in a URL
+ * @param str - Encoded data found in a URL
  * @returns Decoded data or empty string if decoding or parsing failed
  */
 export function decodeFromUrl(str: string) {

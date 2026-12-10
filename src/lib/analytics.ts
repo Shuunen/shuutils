@@ -12,13 +12,13 @@ export type AnalyticsOptions = Readonly<{
 
 /**
  * Generic analytics wrapper, can be used with any analytics third party library
- * @param options the options for the analytics
- * @param options.app the app name, like 'my-project', 'super-app', etc.
- * @param options.log if the analytics will log
- * @param options.onIdentify the callback to identify a user
- * @param options.onPage the callback to track a page
- * @param options.onTrack the callback to track an event
- * @param options.pile if the analytics will pile the events in memory
+ * @param options - the options for the analytics
+ * @param options.app - the app name, like 'my-project', 'super-app', etc.
+ * @param options.log - if the analytics will log
+ * @param options.onIdentify - the callback to identify a user
+ * @param options.onPage - the callback to track a page
+ * @param options.onTrack - the callback to track an event
+ * @param options.pile - if the analytics will pile the events in memory
  * @returns the analytics object
  */
 // oxlint-disable-next-line max-lines-per-function
@@ -27,8 +27,8 @@ export function createAnalytics({ app = 'app-default', log = false, onIdentify, 
   const logger = log ? new Logger() : undefined
   /**
    * Add an item to the memory pile
-   * @param item the item to add
-   * @param data the data to add
+   * @param item - the item to add
+   * @param data - the data to add
    * @returns the result of the operation
    */
   function addToPile(item: string, data?: Record<string, unknown>) {
@@ -65,8 +65,8 @@ export function createAnalytics({ app = 'app-default', log = false, onIdentify, 
   }
   /**
    * Track an event
-   * @param event The event name like 'click', 'download-invoice', etc.
-   * @param additionalData Additional data to track the event
+   * @param event - The event name like 'click', 'download-invoice', etc.
+   * @param additionalData - Additional data to track the event
    * @returns a Result object
    */
   function track(event: string, additionalData?: Record<string, unknown>) {

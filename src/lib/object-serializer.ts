@@ -33,9 +33,9 @@ const markers = {
 
 /**
  * Replacer function for JSON.stringify
- * @param this the context object
- * @param key the key of the object
- * @param value the value of the object
+ * @param this - the context object
+ * @param key - the key of the object
+ * @param value - the value of the object
  * @returns the value of the object
  */
 function replacer(this: unknown, key: string, value?: unknown) {
@@ -64,9 +64,9 @@ const createCircularReplacer = () => {
   const seen = new WeakSet<object>()
   /**
    * Replacer function for JSON.stringify with circular reference handling
-   * @param this the context object
-   * @param key the key being stringified
-   * @param value the value being stringified
+   * @param this - the context object
+   * @param key - the key being stringified
+   * @param value - the value being stringified
    * @returns the value to serialize
    */
   function circularReplacer(this: unknown, key: string, value?: unknown) {
@@ -82,7 +82,7 @@ const createCircularReplacer = () => {
 
 /**
  * Detect function for JSON.parse reviver
- * @param value an unknown value
+ * @param value - an unknown value
  * @returns the type of this value like : "empty", "date"...
  */
 function detect(value?: unknown) /* NOSONAR */ {
@@ -125,8 +125,8 @@ function isSerializedDate(value: unknown): value is SerializedDate {
 
 /**
  * Revive a value parsed by JSON.parse
- * @param value the value of the object
- * @param functions true to revive serialized functions, which runs their source code
+ * @param value - the value of the object
+ * @param functions - true to revive serialized functions, which runs their source code
  * @returns the value of the object
  */
 function revive(value: unknown, functions: boolean): unknown {
@@ -147,10 +147,10 @@ function revive(value: unknown, functions: boolean): unknown {
 
 /**
  * Serializes an object to a string, using JSON.stringify with enhanced support for functions & regex
- * @param object the object to serialize to a string
- * @param options the options
- * @param options.sortKeys if true, the order of keys will be sorted alpha before serialization
- * @param options.indent if true, the output string will be indented for better readability
+ * @param object - the object to serialize to a string
+ * @param options - the options
+ * @param options.sortKeys - if true, the order of keys will be sorted alpha before serialization
+ * @param options.indent - if true, the output string will be indented for better readability
  * @returns the serialized object as a string
  */
 export function objectSerialize(object: Readonly<Record<string, unknown>>, { indent = false, sortKeys = false }: Readonly<{ indent?: boolean; sortKeys?: boolean }> = {}) {
@@ -159,9 +159,9 @@ export function objectSerialize(object: Readonly<Record<string, unknown>>, { ind
 
 /**
  * Deserializes a string to an object, using JSON.parse with enhanced support for functions & regex
- * @param string the string to deserialize to an object
- * @param options the options
- * @param options.functions if true, serialized functions are revived by running their source code, only use it on a trusted string, default false
+ * @param string - the string to deserialize to an object
+ * @param options - the options
+ * @param options.functions - if true, serialized functions are revived by running their source code, only use it on a trusted string, default false
  * @returns the deserialized object
  */
 export function objectDeserialize(string: string, { functions = false }: Readonly<{ functions?: boolean }> = {}) {
